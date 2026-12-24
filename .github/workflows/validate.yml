@@ -77,4 +77,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1  # v7.0.1
         with:
           persist-credentials: false
-      - uses: svyatov/setup-skillspector@451614c57972f6053b0bd07f73503aeaf9addbe5  # v1.0.0
+      - uses: svyatov/setup-skillspector@4dea055c6355f661c641e5f09ceaeb6447c922de  # v1.1.0
